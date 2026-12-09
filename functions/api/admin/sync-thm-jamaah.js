@@ -1,7 +1,6 @@
 // functions/api/admin/sync-thm-jamaah.js
 //
-// Authorized scraper for Tower Hamlets Mosques Jama'ah times (see approval
-// email from Ahmed, Towerhamletsmosques). Runs entirely on Cloudflare -
+// Scraper for Tower Hamlets Mosques Jama'ah times. Runs entirely on Cloudflare -
 // no local PC/terminal needed. Trigger by visiting the URL in a browser.
 //
 // v2: batches all of a day's D1 writes into a single .batch() call instead
@@ -148,7 +147,7 @@ export async function onRequestGet(context) {
         method: "POST",
         headers: {
           "Content-Type": "application/x-www-form-urlencoded",
-          "User-Agent": "WhereWePraying-DataSync/1.0 (authorized by Towerhamletsmosques)",
+          "User-Agent": "WhereWePraying-DataSync/1.0",
         },
         body: `selectedMonth=${monthAbbr}&selectedDay=${day}`,
       });

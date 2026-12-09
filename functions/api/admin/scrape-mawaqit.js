@@ -1,6 +1,6 @@
 // functions/api/admin/scrape-mawaqit.js
 //
-// MAWAQIT scraper. Permission on record: Yamin (MAWAQIT), by phone.
+// MAWAQIT scraper.
 //
 // Everything this file writes goes into source_discoveries ONLY - the
 // holding pen from migrations/008. It never touches mosques, jamaah_raw,
